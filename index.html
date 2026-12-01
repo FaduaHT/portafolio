@@ -20,7 +20,10 @@
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
     <header class="site-header">
-        <a href="#inicio" class="logo" aria-label="Inicio">F</a>
+        <a href="#inicio" class="brand" aria-label="Inicio">
+            <span class="brand-tag">/portfolio</span>
+            <span class="logo">fh.</span>
+        </a>
         <nav class="main-nav" aria-label="Navegación principal">
             <a href="#sobre-mi" class="nav-link">sobre_mí</a>
             <a href="#skills" class="nav-link">skills</a>
@@ -37,31 +40,30 @@
             <div class="hero-text">
                 <p class="prompt">&gt; hola, soy<span class="cursor" aria-hidden="true">_</span></p>
                 <h1 class="hero-title">Fadoua<br><span class="accent">Hathouti</span></h1>
-                <p class="hero-lead">Desarrolladora full stack con .NET y Angular. Trabajo en un producto SaaS
-                    desplegado
-                    en Azure y, en un equipo pequeño, me ocupo también de la parte de IT y de la seguridad. Formada en
-                    IA
-                    y Big Data.</p>
+                <p class="hero-lead">Desarrolladora full stack con .NET y Angular. Soy la desarrolladora principal de un
+                    SaaS
+                    de gestión de emergencias desplegado en Azure y, en un equipo pequeño, me ocupo también de la parte
+                    de IT y de la seguridad. Formada en IA y Big Data.</p>
                 <ul class="chips" aria-label="Áreas">
                     <li>.NET + Angular</li>
                     <li>Azure</li>
                     <li>IA</li>
-                    <li>seguridad · ENS</li>
+                    <li>API REST</li>
                     <li>Valencia</li>
                 </ul>
                 <div class="hero-actions">
                     <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
-                    <a href="CV_Fadoua_Hathouti.pdf" class="btn btn-outline" download>Descargar CV</a>
+                    <a href="cv.pdf" class="btn btn-outline" download>Descargar CV</a>
                 </div>
             </div>
+
             <div class="hero-photo">
                 <div class="window window--shadow-pink">
                     <div class="window-bar window-bar--pink">
                         <span>fadoua.png</span><span class="window-controls" aria-hidden="true">— ▢ ✕</span>
                     </div>
                     <div class="window-menu" aria-hidden="true">
-                        <span>Archivo</span><span>Editar</span><span>Ver</span><span>Imagen</span>
-                    </div>
+                        <span>Archivo</span><span>Editar</span><span>Ver</span><span>Imagen</span></div>
                     <img src="assets/fadoua.jpg" alt="Fadoua Hathouti, sonriendo, con gafas verdes" width="960"
                         height="1200">
                 </div>
@@ -90,15 +92,17 @@
                 <div class="window-body about">
                     <div class="about-text">
                         <p>Trabajo en 112maps, una pequeña empresa que empezó haciendo planes de emergencia y acabó
-                            desarrollando su propio software SaaS para digitalizarlos. Llegué en 2024, después de unas
-                            prácticas en Buscalia, y como pasa en los equipos pequeños, aquí todos hacemos un poco de
-                            todo.</p>
-                        <p>Eso me ha hecho aprender mucho más allá del código. Desarrollo el producto con .NET y
-                            Angular,
-                            me encargo de la infraestructura en Azure, de la parte de IT y de la adecuación al ENS,
-                            siempre
-                            trabajando en equipo con Git y GitHub. En estos años he llegado a conocer a fondo el sector
-                            de las emergencias.</p>
+                            desarrollando su propio software SaaS para gestionarlas. Llegué en 2024, después de unas
+                            prácticas en Buscalia. El código lo había desarrollado una empresa externa y, desde
+                            entonces,
+                            soy la desarrolladora principal del producto: lo he refactorizado y he llevado cada nueva
+                            funcionalidad de principio a fin con .NET y Angular.</p>
+                        <p>Como pasa en los equipos pequeños, aquí todos hacemos un poco de todo, y eso me ha hecho
+                            aprender
+                            mucho más allá del código: me encargo de la infraestructura en Azure, de la parte de IT y de
+                            la
+                            adecuación al ENS, siempre trabajando en equipo con Git y GitHub. En estos años he llegado a
+                            conocer a fondo el sector de las emergencias.</p>
                         <p>Soy Técnica Superior en DAM, con especialización en IA y Big Data, donde trabajé el
                             entrenamiento
                             de modelos con Python y las automatizaciones con n8n. Antes estudié Biología y
@@ -147,9 +151,12 @@
                     </ul>
                 </div>
                 <div class="skill-group">
-                    <h3>Datos</h3>
+                    <h3>Datos y geoespacial</h3>
                     <ul class="tags">
                         <li>SQL Server</li>
+                        <li>GeoJSON</li>
+                        <li>KML</li>
+                        <li>WMS</li>
                         <li>NoSQL (Firebase)</li>
                         <li>Kafka</li>
                         <li>Spark Streaming</li>
@@ -172,16 +179,23 @@
                     </ul>
                 </div>
                 <div class="skill-group">
-                    <h3>Seguridad, sistemas e idiomas</h3>
+                    <h3>Seguridad y sistemas</h3>
                     <ul class="tags">
                         <li>ENS categoría alta</li>
                         <li>Administración de sistemas</li>
                         <li>IoT: GPS y dashcams</li>
-                        <li>Español y árabe nativos</li>
-                        <li>Inglés B1</li>
                     </ul>
                 </div>
             </div>
+            <h3 class="sub-title">Idiomas</h3>
+            <ul class="langs">
+                <li><b>Español</b><span class="lvl"
+                        aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>nativo</span></li>
+                <li><b>Árabe</b><span class="lvl"
+                        aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>nativo</span></li>
+                <li><b>Inglés</b><span class="lvl" aria-hidden="true"><i></i><i></i><i></i><i class="off"></i><i
+                            class="off"></i></span><span>B1</span></li>
+            </ul>
         </section>
 
         <section id="experiencia" class="section">
@@ -189,15 +203,37 @@
             <div class="exp">
                 <div class="exp-head">
                     <p class="exp-company">112maps</p>
-                    <p class="exp-dates">ago 2024 → hoy</p>
-                    <p class="exp-about">Pequeña empresa de planes de emergencia y software para su gestión.</p>
+                    <p class="exp-dates">jul 2024 → hoy</p>
+                    <p class="exp-about">Pequeña empresa de planes de emergencia y de un SaaS para gestionarlas.</p>
                     <p class="exp-role">Desarrolladora full stack</p>
                 </div>
                 <dl class="exp-functions">
                     <div>
                         <dt>Producto</dt>
-                        <dd>Desarrollo full stack del producto principal, un SaaS de digitalización de planes de
-                            emergencia: backend en .NET, frontend en Angular y app móvil en Ionic.</dd>
+                        <dd>Desarrolladora principal de un SaaS multi-tenant de gestión de emergencias: backend en .NET,
+                            frontend en Angular y app móvil en Ionic. Tomé el relevo del código de una empresa externa
+                            y, durante casi dos años como única desarrolladora interna, he llevado cada funcionalidad de
+                            principio a fin: análisis con negocio, diseño, desarrollo, pruebas y despliegue.</dd>
+                    </div>
+                    <div>
+                        <dt>Refactorización</dt>
+                        <dd>Reescritura del código heredado en componentes con una única responsabilidad, más fáciles de
+                            mantener y de ampliar.</dd>
+                    </div>
+                    <div>
+                        <dt>Alertas AEMET</dt>
+                        <dd>Integración automatizada con la API de AEMET: cada alerta meteorológica se asigna a los
+                            municipios afectados por su código INE y llega a los dispositivos de sus usuarios.</dd>
+                    </div>
+                    <div>
+                        <dt>Geoespacial</dt>
+                        <dd>Puntos de interés y capas cartográficas (GeoJSON, KML, WMS) de organismos oficiales como el
+                            IGN y el ICV.</dd>
+                    </div>
+                    <div>
+                        <dt>Funcionalidades</dt>
+                        <dd>Autenticación con OTP, notificaciones por correo (SMTP), mensajes programados, eventos,
+                            grupos y procesos en segundo plano.</dd>
                     </div>
                     <div>
                         <dt>Azure</dt>
@@ -215,8 +251,8 @@
                     </div>
                     <div>
                         <dt>Seguridad · ENS</dt>
-                        <dd>Lidero, junto con la consultora Audidat, la adecuación al Esquema Nacional de Seguridad de
-                            categoría alta. Certificación prevista para principios de 2027.</dd>
+                        <dd>Lidero, junto con una consultora externa, la adecuación al Esquema Nacional de Seguridad de
+                            categoría alta.</dd>
                     </div>
                     <div>
                         <dt>IoT</dt>
@@ -307,7 +343,7 @@
                 </div>
                 <div class="contact-links">
                     <a href="mailto:hathoutifadoua@gmail.com" class="btn btn-light">hathoutifadoua@gmail.com</a>
-                    <a href="https://linkedin.com/in/tuusuario" target="_blank" rel="noopener"
+                    <a href="https://www.linkedin.com/in/fadouahathouti/" target="_blank" rel="noopener"
                         class="btn btn-ghost">LinkedIn</a>
                     <a href="https://github.com/FaduaHT" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
                 </div>
