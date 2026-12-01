@@ -97,6 +97,24 @@ a:hover {
     padding: 12px var(--pad);
 }
 
+.brand {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    text-decoration: none;
+}
+
+.brand-tag {
+    font-family: var(--font-pixel);
+    font-size: 13px;
+    line-height: 1;
+    color: var(--accent);
+    background: var(--pink-soft);
+    border: 2px solid var(--ink);
+    padding: 3px 8px;
+}
+
 .logo {
     font-family: var(--font-display);
     font-style: italic;
@@ -716,4 +734,61 @@ a:hover {
     .flower-divider {
         gap: 12px;
     }
+}
+
+/* ---------- Idiomas ---------- */
+
+.sub-title {
+    margin: 36px 0 14px;
+    font-family: var(--font-pixel);
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--ink);
+}
+
+.langs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 20px;
+}
+
+.langs li {
+    border: 2px solid var(--ink);
+    background: var(--surface);
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.langs b {
+    font-family: var(--font-pixel);
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--accent);
+    min-width: 88px;
+}
+
+.langs .lvl {
+    display: flex;
+    gap: 4px;
+}
+
+.langs .lvl i {
+    width: 12px;
+    height: 12px;
+    background: var(--pink);
+}
+
+.langs .lvl i.off {
+    background: var(--pink-soft);
+    outline: 1px solid var(--pink);
+}
+
+.langs span:last-child {
+    font-family: var(--font-pixel);
+    color: var(--muted);
 }
