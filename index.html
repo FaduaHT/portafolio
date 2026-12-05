@@ -1,128 +1,132 @@
 <!DOCTYPE html>
+
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Fadoua Hathouti — Desarrolladora Full Stack</title>
-    <meta name="description"
-        content="Portafolio de Fadoua Hathouti Lahrech, desarrolladora full stack en Valencia: .NET, Angular, Azure, seguridad (ENS) e IA.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta
+        content="Portafolio de Fadoua Hathouti Lahrech, desarrolladora full stack en Valencia: .NET, Angular, Azure, seguridad (ENS) e IA."
+        name="description" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&family=Pixelify+Sans:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&amp;family=Pixelify+Sans:wght@400;600&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
 </head>
 
 <body>
-
-    <a class="skip-link" href="#contenido">Saltar al contenido</a>
-
+    <a class="skip-link" data-i18n="skip" href="#contenido">Saltar al contenido</a>
     <header class="site-header">
-        <a href="#inicio" class="brand" aria-label="Inicio">
+        <a aria-label="Inicio" class="brand" data-i18n-aria-label="nav.home" href="#inicio">
             <span class="brand-tag">/portfolio</span>
             <span class="logo">fh.</span>
         </a>
-        <nav class="main-nav" aria-label="Navegación principal">
-            <a href="#sobre-mi" class="nav-link">sobre_mí</a>
-            <a href="#skills" class="nav-link">skills</a>
-            <a href="#experiencia" class="nav-link">experiencia</a>
-            <a href="#proyectos" class="nav-link">proyectos</a>
-            <a href="#formacion" class="nav-link">formación</a>
-            <a href="#contacto" class="nav-link">contacto</a>
+        <nav aria-label="Navegación principal" class="main-nav" data-i18n-aria-label="nav.label">
+            <a class="nav-link" data-i18n="nav.0" href="#sobre-mi">sobre_mí</a>
+            <a class="nav-link" data-i18n="nav.1" href="#skills">skills</a>
+            <a class="nav-link" data-i18n="nav.2" href="#experiencia">experiencia</a>
+            <a class="nav-link" data-i18n="nav.3" href="#proyectos">proyectos</a>
+            <a class="nav-link" data-i18n="nav.4" href="#formacion">formación</a>
+            <a class="nav-link" data-i18n="nav.5" href="#contacto">contacto</a>
         </nav>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+            <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
     </header>
-
     <main id="contenido">
-
-        <section id="inicio" class="section hero">
+        <section class="section hero" id="inicio">
             <div class="hero-text">
-                <p class="prompt">&gt; hola, soy<span class="cursor" aria-hidden="true">_</span></p>
-                <h1 class="hero-title">Fadoua<br><span class="accent">Hathouti</span></h1>
-                <p class="hero-lead">Desarrolladora full stack con .NET y Angular. Soy la desarrolladora principal de un
-                    SaaS
+                <p class="prompt" data-i18n="hero.prompt">&gt; hola, soy<span aria-hidden="true" class="cursor">_</span>
+                </p>
+                <h1 class="hero-title">Fadoua<br /><span class="accent">Hathouti</span></h1>
+                <p class="hero-lead" data-i18n="hero.lead">Desarrolladora full stack con .NET y Angular. Soy la
+                    desarrolladora principal de un SaaS
                     de gestión de emergencias desplegado en Azure y, en un equipo pequeño, me ocupo también de la parte
                     de IT y de la seguridad. Formada en IA y Big Data.</p>
-                <ul class="chips" aria-label="Áreas">
+                <ul aria-label="Áreas" class="chips" data-i18n-aria-label="hero.chips_label">
                     <li>.NET + Angular</li>
                     <li>Azure</li>
-                    <li>IA</li>
-                    <li>API REST</li>
+                    <li data-i18n="hero.chip.2">IA</li>
+                    <li data-i18n="hero.chip.3">API REST</li>
                     <li>Valencia</li>
                 </ul>
                 <div class="hero-actions">
-                    <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
-                    <a href="cv.pdf" class="btn btn-outline" download>Descargar CV</a>
+                    <a class="btn btn-primary" data-i18n="hero.btn.0" href="#proyectos">Ver proyectos</a>
+                    <a class="btn btn-outline" data-i18n="hero.btn.1" download="" data-i18n-href="hero.cv_href"
+                        href="CV_Fadoua_Hathouti.pdf">Descargar CV</a>
                 </div>
             </div>
-
             <div class="hero-photo">
                 <div class="window window--shadow-pink">
                     <div class="window-bar window-bar--pink">
-                        <span>fadoua.png</span><span class="window-controls" aria-hidden="true">— ▢ ✕</span>
+                        <span>fadoua.png</span><span aria-hidden="true" class="window-controls">— ▢ ✕</span>
                     </div>
-                    <div class="window-menu" aria-hidden="true">
-                        <span>Archivo</span><span>Editar</span><span>Ver</span><span>Imagen</span></div>
-                    <img src="assets/fadoua.jpg" alt="Fadoua Hathouti, sonriendo, con gafas verdes" width="960"
-                        height="1200">
+                    <div aria-hidden="true" class="window-menu"><span data-i18n="hero.menu.0">Archivo</span><span
+                            data-i18n="hero.menu.1">Editar</span><span data-i18n="hero.menu.2">Ver</span><span
+                            data-i18n="hero.menu.3">Imagen</span></div>
+                    <img alt="Fadoua Hathouti, sonriendo, con gafas verdes" data-i18n-alt="hero.alt" height="1200"
+                        src="assets/fadoua.jpg" width="960" />
                 </div>
-                <div class="pixel-flower pixel-flower--hero" data-pattern="rose" data-px="10" aria-hidden="true"></div>
-                <svg class="pixel-cursor" aria-hidden="true" width="34" height="48" viewBox="0 0 17 24"
-                    shape-rendering="crispEdges">
+                <div aria-hidden="true" class="pixel-flower pixel-flower--hero" data-pattern="rose" data-px="10"></div>
+                <svg aria-hidden="true" class="pixel-cursor" height="48" shape-rendering="crispEdges"
+                    viewbox="0 0 17 24" width="34">
                     <path
-                        d="M0 0h2v2h2v2h2v2h2v2h2v2h2v2h2v2h-5v2h1v2h1v2h1v2h-2v2h-2v-2h-1v-2h-1v-2h-1v-2h-2v2h-2v2h-2z" />
+                        d="M0 0h2v2h2v2h2v2h2v2h2v2h2v2h2v2h-5v2h1v2h1v2h1v2h-2v2h-2v-2h-1v-2h-1v-2h-1v-2h-2v2h-2v2h-2z">
+                    </path>
                 </svg>
             </div>
         </section>
-
-        <div class="flower-divider" aria-hidden="true">
+        <div aria-hidden="true" class="flower-divider">
             <div class="pixel-flower" data-pattern="bud" data-px="5"></div>
             <div class="pixel-flower" data-pattern="rose" data-px="5"></div>
             <div class="pixel-flower" data-pattern="bud" data-px="5"></div>
             <div class="pixel-flower" data-pattern="rose" data-px="5"></div>
             <div class="pixel-flower" data-pattern="bud" data-px="5"></div>
         </div>
-
-        <section id="sobre-mi" class="section">
+        <section class="section" id="sobre-mi">
             <div class="window">
                 <div class="window-bar">
-                    <h2>sobre_mi.txt</h2><span class="window-controls" aria-hidden="true">✕</span>
+                    <h2 data-i18n="about.title">sobre_mi.txt</h2><span aria-hidden="true"
+                        class="window-controls">✕</span>
                 </div>
                 <div class="window-body about">
                     <div class="about-text">
-                        <p>Trabajo en 112maps, una pequeña empresa que empezó haciendo planes de emergencia y acabó
+                        <p data-i18n="about.p.0">Trabajo en 112maps, una pequeña empresa que empezó haciendo planes de
+                            emergencia y acabó
                             desarrollando su propio software SaaS para gestionarlas. Llegué en 2024, después de unas
                             prácticas en Buscalia. El código lo había desarrollado una empresa externa y, desde
                             entonces,
                             soy la desarrolladora principal del producto: lo he refactorizado y he llevado cada nueva
                             funcionalidad de principio a fin con .NET y Angular.</p>
-                        <p>Como pasa en los equipos pequeños, aquí todos hacemos un poco de todo, y eso me ha hecho
-                            aprender
+                        <p data-i18n="about.p.1">Como pasa en los equipos pequeños, aquí todos hacemos un poco de todo,
+                            y eso me ha hecho aprender
                             mucho más allá del código: me encargo de la infraestructura en Azure, de la parte de IT y de
                             la
                             adecuación al ENS, siempre trabajando en equipo con Git y GitHub. En estos años he llegado a
                             conocer a fondo el sector de las emergencias.</p>
-                        <p>Soy Técnica Superior en DAM, con especialización en IA y Big Data, donde trabajé el
-                            entrenamiento
+                        <p data-i18n="about.p.2">Soy Técnica Superior en DAM, con especialización en IA y Big Data,
+                            donde trabajé el entrenamiento
                             de modelos con Python y las automatizaciones con n8n. Antes estudié Biología y
                             Telecomunicaciones.
                             Me interesa la tecnología que resuelve problemas reales de personas.</p>
                     </div>
                     <ul class="stats">
-                        <li><b>2+</b><span>años de experiencia</span></li>
-                        <li><b>ENS</b><span>categoría alta</span></li>
-                        <li><b>10+</b><span>alumnos tutorizados</span></li>
+                        <li><b>2+</b><span data-i18n="about.stat.0">años de experiencia</span></li>
+                        <li><b>ENS</b><span data-i18n="about.stat.1">categoría alta</span></li>
+                        <li><b>10+</b><span data-i18n="about.stat.2">alumnos tutorizados</span></li>
                     </ul>
                 </div>
             </div>
         </section>
-
-        <section id="skills" class="section">
-            <h2 class="section-title">Skills<span class="accent">.</span></h2>
+        <section class="section" id="skills">
+            <h2 class="section-title" data-i18n="skills.title">Skills<span class="accent">.</span></h2>
             <div class="skills-grid">
                 <div class="skill-group">
-                    <h3>Backend</h3>
+                    <h3 data-i18n="skills.group.0">Backend</h3>
                     <ul class="tags">
                         <li>.NET</li>
                         <li>API REST</li>
@@ -131,7 +135,7 @@
                     </ul>
                 </div>
                 <div class="skill-group">
-                    <h3>Frontend y móvil</h3>
+                    <h3 data-i18n="skills.group.1">Frontend y móvil</h3>
                     <ul class="tags">
                         <li>Angular</li>
                         <li>Ionic</li>
@@ -139,7 +143,7 @@
                     </ul>
                 </div>
                 <div class="skill-group">
-                    <h3>Cloud y DevOps</h3>
+                    <h3 data-i18n="skills.group.2">Cloud y DevOps</h3>
                     <ul class="tags">
                         <li>Azure App Service</li>
                         <li>Azure SQL</li>
@@ -151,7 +155,7 @@
                     </ul>
                 </div>
                 <div class="skill-group">
-                    <h3>Datos y geoespacial</h3>
+                    <h3 data-i18n="skills.group.3">Datos y geoespacial</h3>
                     <ul class="tags">
                         <li>SQL Server</li>
                         <li>GeoJSON</li>
@@ -166,196 +170,205 @@
                     </ul>
                 </div>
                 <div class="skill-group">
-                    <h3>IA y automatización</h3>
+                    <h3 data-i18n="skills.group.4">IA y automatización</h3>
                     <ul class="tags">
                         <li>TensorFlow</li>
                         <li>PyTorch</li>
                         <li>scikit-learn</li>
                         <li>NumPy</li>
-                        <li>Redes neuronales</li>
+                        <li data-i18n="skills.tag.28">Redes neuronales</li>
                         <li>RAG</li>
                         <li>n8n</li>
-                        <li>Estadística aplicada</li>
+                        <li data-i18n="skills.tag.31">Estadística aplicada</li>
                     </ul>
                 </div>
                 <div class="skill-group">
-                    <h3>Seguridad y sistemas</h3>
+                    <h3 data-i18n="skills.group.5">Seguridad y sistemas</h3>
                     <ul class="tags">
-                        <li>ENS categoría alta</li>
-                        <li>Administración de sistemas</li>
-                        <li>IoT: GPS y dashcams</li>
+                        <li data-i18n="skills.tag.32">ENS categoría alta</li>
+                        <li data-i18n="skills.tag.33">Administración de sistemas</li>
+                        <li data-i18n="skills.tag.34">IoT: GPS y dashcams</li>
                     </ul>
                 </div>
             </div>
-            <h3 class="sub-title">Idiomas</h3>
+            <h3 class="sub-title" data-i18n="skills.langs_title">Idiomas</h3>
             <ul class="langs">
-                <li><b>Español</b><span class="lvl"
-                        aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>nativo</span></li>
-                <li><b>Árabe</b><span class="lvl"
-                        aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>nativo</span></li>
-                <li><b>Inglés</b><span class="lvl" aria-hidden="true"><i></i><i></i><i></i><i class="off"></i><i
-                            class="off"></i></span><span>B1</span></li>
+                <li><b data-i18n="skills.lang.0">Español</b><span aria-hidden="true"
+                        class="lvl"><i></i><i></i><i></i><i></i><i></i></span><span
+                        data-i18n="skills.level.0">nativo</span></li>
+                <li><b data-i18n="skills.lang.1">Árabe</b><span aria-hidden="true"
+                        class="lvl"><i></i><i></i><i></i><i></i><i></i></span><span
+                        data-i18n="skills.level.1">nativo</span></li>
+                <li><b data-i18n="skills.lang.2">Inglés</b><span aria-hidden="true" class="lvl"><i></i><i></i><i></i><i
+                            class="off"></i><i class="off"></i></span><span data-i18n="skills.level.2">B1</span></li>
             </ul>
         </section>
-
-        <section id="experiencia" class="section">
-            <h2 class="section-title">Experiencia<span class="accent">.</span></h2>
+        <section class="section" id="experiencia">
+            <h2 class="section-title" data-i18n="exp.title">Experiencia<span class="accent">.</span></h2>
             <div class="exp">
                 <div class="exp-head">
                     <p class="exp-company">112maps</p>
-                    <p class="exp-dates">jul 2024 → hoy</p>
-                    <p class="exp-about">Pequeña empresa de planes de emergencia y de un SaaS para gestionarlas.</p>
-                    <p class="exp-role">Desarrolladora full stack</p>
+                    <p class="exp-dates" data-i18n="exp.0.dates">jul 2024 → hoy</p>
+                    <p class="exp-about" data-i18n="exp.0.about">Pequeña empresa de planes de emergencia y de un SaaS
+                        para gestionarlas.</p>
+                    <p class="exp-role" data-i18n="exp.0.role">Desarrolladora full stack</p>
                 </div>
                 <dl class="exp-functions">
                     <div>
-                        <dt>Producto</dt>
-                        <dd>Desarrolladora principal de un SaaS multi-tenant de gestión de emergencias: backend en .NET,
-                            frontend en Angular y app móvil en Ionic. Tomé el relevo del código de una empresa externa
-                            y, durante casi dos años como única desarrolladora interna, he llevado cada funcionalidad de
-                            principio a fin: análisis con negocio, diseño, desarrollo, pruebas y despliegue.</dd>
+                        <dt data-i18n="exp.0.dt.0">Producto</dt>
+                        <dd data-i18n="exp.0.dd.0">Desarrolladora principal de un SaaS multi-tenant de gestión de
+                            emergencias: backend en .NET, frontend en Angular y app móvil en Ionic. Tomé el relevo del
+                            código de una empresa externa y, durante casi dos años como única desarrolladora interna, he
+                            llevado cada funcionalidad de principio a fin: análisis con negocio, diseño, desarrollo,
+                            pruebas y despliegue.</dd>
                     </div>
                     <div>
-                        <dt>Refactorización</dt>
-                        <dd>Reescritura del código heredado en componentes con una única responsabilidad, más fáciles de
-                            mantener y de ampliar.</dd>
+                        <dt data-i18n="exp.0.dt.1">Refactorización</dt>
+                        <dd data-i18n="exp.0.dd.1">Reescritura del código heredado en componentes con una única
+                            responsabilidad, más fáciles de mantener y de ampliar.</dd>
                     </div>
                     <div>
-                        <dt>Alertas AEMET</dt>
-                        <dd>Integración automatizada con la API de AEMET: cada alerta meteorológica se asigna a los
-                            municipios afectados por su código INE y llega a los dispositivos de sus usuarios.</dd>
+                        <dt data-i18n="exp.0.dt.2">Alertas AEMET</dt>
+                        <dd data-i18n="exp.0.dd.2">Integración automatizada con la API de AEMET: cada alerta
+                            meteorológica se asigna a los municipios afectados por su código INE y llega a los
+                            dispositivos de sus usuarios.</dd>
                     </div>
                     <div>
-                        <dt>Geoespacial</dt>
-                        <dd>Puntos de interés y capas cartográficas (GeoJSON, KML, WMS) de organismos oficiales como el
-                            IGN y el ICV.</dd>
+                        <dt data-i18n="exp.0.dt.3">Geoespacial</dt>
+                        <dd data-i18n="exp.0.dd.3">Puntos de interés y capas cartográficas (GeoJSON, KML, WMS) de
+                            organismos oficiales como el IGN y el ICV.</dd>
                     </div>
                     <div>
-                        <dt>Funcionalidades</dt>
-                        <dd>Autenticación con OTP, notificaciones por correo (SMTP), mensajes programados, eventos,
-                            grupos y procesos en segundo plano.</dd>
+                        <dt data-i18n="exp.0.dt.4">Funcionalidades</dt>
+                        <dd data-i18n="exp.0.dd.4">Autenticación con OTP, notificaciones push (iOS y Android) y por
+                            correo (SMTP), mensajes programados, eventos, grupos y procesos en segundo plano.</dd>
                     </div>
                     <div>
-                        <dt>Azure</dt>
-                        <dd>Infraestructura y despliegue íntegramente en Azure: App Service, Azure SQL, Pipelines, Key
-                            Vault, etc.</dd>
+                        <dt data-i18n="exp.0.dt.5">Azure</dt>
+                        <dd data-i18n="exp.0.dd.5">Infraestructura y despliegue íntegramente en Azure: App Service,
+                            Azure SQL, Pipelines, Key Vault, etc.</dd>
                     </div>
                     <div>
-                        <dt>Git y equipo</dt>
-                        <dd>Trabajo en equipo con Git y GitHub (ramas, commits y pull requests), incluida la
-                            colaboración con una empresa externa de desarrollo.</dd>
+                        <dt data-i18n="exp.0.dt.6">Git y equipo</dt>
+                        <dd data-i18n="exp.0.dd.6">Trabajo en equipo con Git y GitHub (ramas, commits y pull requests),
+                            incluida la colaboración con una empresa externa de desarrollo.</dd>
                     </div>
                     <div>
-                        <dt>Responsable de IT</dt>
-                        <dd>Selección, compra, configuración y mantenimiento de equipos e infraestructura.</dd>
+                        <dt data-i18n="exp.0.dt.7">Responsable de IT</dt>
+                        <dd data-i18n="exp.0.dd.7">Selección, compra, configuración y mantenimiento de equipos e
+                            infraestructura.</dd>
                     </div>
                     <div>
-                        <dt>Seguridad · ENS</dt>
-                        <dd>Lidero, junto con una consultora externa, la adecuación al Esquema Nacional de Seguridad de
-                            categoría alta.</dd>
+                        <dt data-i18n="exp.0.dt.8">Seguridad · ENS</dt>
+                        <dd data-i18n="exp.0.dd.8">Lidero, junto con una consultora externa, la adecuación al Esquema
+                            Nacional de Seguridad de categoría alta.</dd>
                     </div>
                     <div>
-                        <dt>IoT</dt>
-                        <dd>Integración de dispositivos IoT con la plataforma.</dd>
+                        <dt data-i18n="exp.0.dt.9">IoT</dt>
+                        <dd data-i18n="exp.0.dd.9">Integración de dispositivos IoT con la plataforma.</dd>
                     </div>
                     <div>
-                        <dt>Emergencias</dt>
-                        <dd>Conocimiento profundo del sector de las emergencias tras más de dos años trabajando en él.
-                        </dd>
+                        <dt data-i18n="exp.0.dt.10">Emergencias</dt>
+                        <dd data-i18n="exp.0.dd.10">Conocimiento profundo del sector de las emergencias tras más de dos
+                            años trabajando en él.</dd>
                     </div>
                     <div>
-                        <dt>Tutorización</dt>
-                        <dd>Formación de más de 10 alumnos de DAM en prácticas en Angular y .NET.</dd>
+                        <dt data-i18n="exp.0.dt.11">Tutorización</dt>
+                        <dd data-i18n="exp.0.dd.11">Formación de más de 10 alumnos de DAM en prácticas en Angular y
+                            .NET.</dd>
                     </div>
                 </dl>
             </div>
             <div class="exp">
                 <div class="exp-head">
                     <p class="exp-company">Buscalia</p>
-                    <p class="exp-dates">abr 2024 → jul 2024</p>
-                    <p class="exp-about">Empresa de dispositivos IoT de localización GPS para vehículos.</p>
-                    <p class="exp-role">Desarrolladora en prácticas</p>
+                    <p class="exp-dates" data-i18n="exp.1.dates">abr 2024 → jul 2024</p>
+                    <p class="exp-about" data-i18n="exp.1.about">Empresa de dispositivos IoT de localización GPS para
+                        vehículos.</p>
+                    <p class="exp-role" data-i18n="exp.1.role">Desarrolladora en prácticas</p>
                 </div>
                 <dl class="exp-functions">
                     <div>
-                        <dt>Dashcams</dt>
-                        <dd>Investigué y seleccioné dashcams por calidad-precio y funcionalidades para ampliar el
-                            servicio de la empresa.</dd>
+                        <dt data-i18n="exp.1.dt.0">Dashcams</dt>
+                        <dd data-i18n="exp.1.dd.0">Investigué y seleccioné dashcams por calidad-precio y funcionalidades
+                            para ampliar el servicio de la empresa.</dd>
                     </div>
                 </dl>
             </div>
         </section>
-
-        <section id="proyectos" class="section">
-            <h2 class="section-title">Proyectos<span class="accent">.</span></h2>
+        <section class="section" id="proyectos">
+            <h2 class="section-title" data-i18n="proj.title">Proyectos<span class="accent">.</span></h2>
             <div class="projects-grid">
                 <article class="window window--shadow-dark project">
-                    <div class="window-bar window-bar--pink"><span>streaming.exe</span><span class="window-controls"
-                            aria-hidden="true">— ▢ ✕</span></div>
+                    <div class="window-bar window-bar--pink"><span>streaming.exe</span><span aria-hidden="true"
+                            class="window-controls">— ▢ ✕</span></div>
                     <div class="window-body">
-                        <h3>Datos en tiempo real</h3>
-                        <p>Streaming de datos de mercado de Binance por WebSocket, procesado con Spark Structured
+                        <h3 data-i18n="proj.0.h">Datos en tiempo real</h3>
+                        <p data-i18n="proj.0.p">Streaming de datos de mercado de Binance por WebSocket, procesado con
+                            Spark Structured
                             Streaming, guardado en HDFS y visualizado en tiempo real en Grafana.</p>
                         <p class="project-stack">kafka · spark · hdfs · grafana</p>
-                        <p class="project-links"><a href="https://github.com/FaduaHT/Crypto_Exchange" target="_blank"
-                                rel="noopener">Ver en GitHub</a></p>
+                        <p class="project-links"><a data-i18n="proj.0.link"
+                                href="https://github.com/FaduaHT/Crypto_Exchange" rel="noopener" target="_blank">Ver en
+                                GitHub</a></p>
                     </div>
                 </article>
                 <article class="window window--shadow-dark project">
-                    <div class="window-bar window-bar--pink"><span>rag_bot.exe</span><span class="window-controls"
-                            aria-hidden="true">— ▢ ✕</span></div>
+                    <div class="window-bar window-bar--pink"><span>rag_bot.exe</span><span aria-hidden="true"
+                            class="window-controls">— ▢ ✕</span></div>
                     <div class="window-body">
-                        <h3>Chatbot RAG</h3>
-                        <p>Chatbot con arquitectura RAG que responde apoyándose en documentación propia en lugar de solo
+                        <h3 data-i18n="proj.1.h">Chatbot RAG</h3>
+                        <p data-i18n="proj.1.p">Chatbot con arquitectura RAG que responde apoyándose en documentación
+                            propia en lugar de solo
                             en el conocimiento del modelo.</p>
                         <p class="project-stack">python · ia · rag</p>
-                        <p class="project-links"><a href="https://github.com/FaduaHT/ChatBot_RAG" target="_blank"
-                                rel="noopener">Ver en GitHub</a></p>
+                        <p class="project-links"><a data-i18n="proj.1.link"
+                                href="https://github.com/FaduaHT/ChatBot_RAG" rel="noopener" target="_blank">Ver en
+                                GitHub</a></p>
                     </div>
                 </article>
             </div>
         </section>
-
-        <section id="formacion" class="section">
-            <h2 class="section-title">Formación<span class="accent">.</span></h2>
+        <section class="section" id="formacion">
+            <h2 class="section-title" data-i18n="edu.title">Formación<span class="accent">.</span></h2>
             <ol class="timeline">
-                <li><span class="tl-date">2025 – 2026</span><b>Especialización en IA y Big Data</b><span>IES Eduardo
-                        Primo Marqués</span><span class="tl-detail">Entrenamiento de modelos con Python (TensorFlow,
-                        PyTorch, scikit-learn), un proyecto en equipo dentro de la IX Convocatoria Dualiza CaixaBank
-                        para comparar metodologías de IA en la identificación de radiografías, estadística para evaluar
+                <li><span class="tl-date">2025 – 2026</span><b data-i18n="edu.0.title">Especialización en IA y Big
+                        Data</b><span>IES Eduardo Primo Marqués</span><span class="tl-detail"
+                        data-i18n="edu.0.detail">Entrenamiento de modelos con Python (TensorFlow, PyTorch,
+                        scikit-learn), un proyecto en equipo dentro de la IX Convocatoria Dualiza CaixaBank para
+                        comparar metodologías de IA en la identificación de radiografías, estadística para evaluar
                         modelos, visualización con Grafana y Power BI, y automatizaciones con n8n.</span></li>
-                <li><span class="tl-date">2022 – 2024</span><b>Técnico Superior en DAM</b><span>IES Eduardo Primo
-                        Marqués</span></li>
-                <li><span class="tl-date">2019 – 2021</span><b>Estudios de Grado en Biología · 95
-                        ECTS</b><span>Universitat de València</span></li>
-                <li><span class="tl-date">2018 – 2019</span><b>Estudios de Ingeniería de Tecnologías y Servicios de
-                        Telecomunicación · 30 ECTS</b><span>Universitat Politècnica de València</span></li>
+                <li><span class="tl-date">2022 – 2024</span><b data-i18n="edu.1.title">Técnico Superior en
+                        DAM</b><span>IES Eduardo Primo Marqués</span></li>
+                <li><span class="tl-date">2019 – 2021</span><b data-i18n="edu.2.title">Estudios de Grado en Biología ·
+                        95 ECTS</b><span>Universitat de València</span></li>
+                <li><span class="tl-date">2018 – 2019</span><b data-i18n="edu.3.title">Estudios de Ingeniería de
+                        Tecnologías y Servicios de Telecomunicación · 30 ECTS</b><span>Universitat Politècnica de
+                        València</span></li>
             </ol>
         </section>
-
-        <section id="contacto" class="section contact">
+        <section class="section contact" id="contacto">
             <div class="contact-inner">
                 <div>
-                    <p class="prompt prompt--light">&gt; enviar_mensaje.exe</p>
-                    <h2 class="contact-title">Hablemos<span>.</span></h2>
-                    <p class="contact-lead">¿Buscas a alguien para tu equipo? Escríbeme y te respondo lo antes posible.
-                    </p>
+                    <p class="prompt prompt--light" data-i18n="contact.prompt">&gt; enviar_mensaje.exe</p>
+                    <h2 class="contact-title" data-i18n="contact.title">Hablemos<span>.</span></h2>
+                    <p class="contact-lead" data-i18n="contact.lead">¿Buscas a alguien para tu equipo? Escríbeme y te
+                        respondo lo antes posible.</p>
                 </div>
                 <div class="contact-links">
-                    <a href="mailto:hathoutifadoua@gmail.com" class="btn btn-light">hathoutifadoua@gmail.com</a>
-                    <a href="https://www.linkedin.com/in/fadouahathouti/" target="_blank" rel="noopener"
-                        class="btn btn-ghost">LinkedIn</a>
-                    <a href="https://github.com/FaduaHT" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+                    <a class="btn btn-light" href="mailto:hathoutifadoua@gmail.com">hathoutifadoua@gmail.com</a>
+                    <a class="btn btn-ghost" href="https://www.linkedin.com/in/fadouahathouti/" rel="noopener"
+                        target="_blank">LinkedIn</a>
+                    <a class="btn btn-ghost" href="https://github.com/FaduaHT" rel="noopener" target="_blank">GitHub</a>
                 </div>
             </div>
             <footer class="footer-note">
-                <div class="pixel-flower" data-pattern="bud" data-px="4" aria-hidden="true"></div>
-                <p>Hecho a mano con HTML, CSS y JS · © <span id="year">2026</span> Fadoua Hathouti</p>
+                <div aria-hidden="true" class="pixel-flower" data-pattern="bud" data-px="4"></div>
+                <p data-i18n="footer">Hecho a mano con HTML, CSS y JS · © <span id="year">2026</span> Fadoua Hathouti
+                </p>
             </footer>
         </section>
-
     </main>
-
     <script src="script.js"></script>
 </body>
 
