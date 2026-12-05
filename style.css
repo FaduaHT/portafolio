@@ -319,6 +319,11 @@ a:hover {
     min-width: 0;
 }
 
+.hero-text .brand-tag {
+    display: inline-block;
+    margin-bottom: 6px;
+}
+
 .hero-title {
     margin: 6px 0 0;
     font-family: var(--font-display);
@@ -791,4 +796,57 @@ a:hover {
 .langs span:last-child {
     font-family: var(--font-pixel);
     color: var(--muted);
+}
+
+/* ---------- Botón de idioma ---------- */
+
+.lang-switch {
+    display: inline-flex;
+    border: 2px solid var(--ink);
+    font-family: var(--font-pixel);
+    font-size: 15px;
+}
+
+.lang-btn {
+    font: inherit;
+    color: var(--ink);
+    background: transparent;
+    border: 0;
+    padding: 3px 9px;
+    cursor: pointer;
+}
+
+.lang-btn+.lang-btn {
+    border-left: 2px solid var(--ink);
+}
+
+.lang-btn[aria-pressed="true"] {
+    background: var(--accent);
+    color: #fff;
+}
+
+.lang-btn:focus-visible {
+    outline: 2px solid var(--pink);
+    outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+    .brand {
+        order: 1;
+    }
+
+    .lang-switch {
+        order: 2;
+        margin-left: auto;
+        align-self: flex-start;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+    }
+}
+
+.main-nav {
+    margin-left: auto;
 }
