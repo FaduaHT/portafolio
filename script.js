@@ -76,5 +76,75 @@ document.querySelectorAll('.pixel-flower').forEach((el) => {
 
 // ---------- Año del pie ----------
 
-const year = document.getElementById('year');
-if (year) year.textContent = new Date().getFullYear();
+const setYear = () => {
+    const year = document.getElementById('year');
+    if (year) year.textContent = new Date().getFullYear();
+};
+setYear();
+
+// ---------- Idioma (ES / EN) ----------
+// Los textos están en i18n/es.json e i18n/en.json.
+// Cada elemento traducible lleva data-i18n="clave" (su contenido)
+// o data-i18n-alt / data-i18n-aria-label / data-i18n-href (un atributo).
+
+const LANGS = ['es', 'en'];
+const cache = {};
+
+const loadLang = async (lang) => {
+    if (!cache[lang]) {
+        const res = await fetch(`i18n/${lang}.json`);
+        cache[lang] = await res.json();
+    }
+    return cache[lang];
+};
+
+const applyLang = async (lang) => {
+    let t;
+    try {
+        t = await loadLang(lang);
+    } catch (err) {
+        console.warn('No se pudo cargar el idioma', lang, err);
+        return;
+    }
+
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const value = t[el.dataset.i18n];
+        if (value !== undefined) el.innerHTML = value;
+    });
+
+    ['alt', 'aria-label', 'href'].forEach((attr) => {
+        document.querySelectorAll(`[data-i18n-${attr}]`).forEach((el) => {
+            const value = t[el.getAttribute(`data-i18n-${attr}`)];
+            if (value !== undefined) el.setAttribute(attr, value);
+        });
+    });
+
+    document.documentElement.lang = lang;
+    if (t['meta.title']) document.title = t['meta.title'];
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc && t['meta.description']) desc.setAttribute('content', t['meta.description']);
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+        btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang));
+    });
+
+    setYear();
+    try { localStorage.setItem('lang', lang); } catch (err) { /* sin almacenamiento */ }
+};
+
+const initialLang = () => {
+    const fromUrl = new URLSearchParams(location.search).get('lang');
+    if (LANGS.includes(fromUrl)) return fromUrl;
+    try {
+        const saved = localStorage.getItem('lang');
+        if (LANGS.includes(saved)) return saved;
+    } catch (err) { /* sin almacenamiento */ }
+    return (navigator.language || 'es').toLowerCase().startsWith('en') ? 'en' : 'es';
+};
+
+document.querySelectorAll('.lang-btn').forEach((btn) => {
+    btn.addEventListener('click', () => applyLang(btn.dataset.lang));
+});
+
+const startLang = initialLang();
+if (startLang !== 'es') applyLang(startLang);
